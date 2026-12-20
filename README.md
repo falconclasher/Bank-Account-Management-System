@@ -51,4 +51,4 @@ src/
 ## How to Run
 **Eclipse:** File > Import > Existing Projects into Workspace > select this folder > run `main/Main.java`.
 
-**Command line:** `./run.sh` (Linux/Mac) or `run.bat` (Windows). Requires JDK 11 or newer.
+**Command line:** `run.bat` (Windows). Requires JDK 11 or newer.
